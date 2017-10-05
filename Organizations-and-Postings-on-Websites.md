@@ -8,3 +8,9 @@ Below is a list of postings/pages that we have made on websites to (1) advertise
 * [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha)
 * AlternativeTo - TDB
 
+These are organizations that may be interested in the application and where we could spread the word:
+
+* https://centerformsc.org/
+* https://themighty.com/
+* http://bluehackers.org/
+* https://www.if-me.org/
