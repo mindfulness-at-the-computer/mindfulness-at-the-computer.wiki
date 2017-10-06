@@ -1,6 +1,6 @@
 
 * https://twitter.com/tinycarebot
-* 
+* https://addons.mozilla.org/en-US/firefox/addon/BellOfMindfulness/
 
 
 Lists of applications:
