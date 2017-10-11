@@ -1,4 +1,5 @@
 
+* Stillness Buddy
 * https://twitter.com/tinycarebot
 * https://addons.mozilla.org/en-US/firefox/addon/BellOfMindfulness/
 
