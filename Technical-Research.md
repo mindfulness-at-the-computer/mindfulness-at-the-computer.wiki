@@ -1,6 +1,16 @@
 Technical research for the application
 
 
+# Qt
+
+* http://doc.qt.io/qt-5/qerrormessage.html
+* QToolTip
+  * Tool tips (balloon help) for any widget
+* QWhatsThis
+  * Simple description of any widget, i.e. answering the question "What's This?
+* http://doc.qt.io/qt-5/qstyle.html
+
+
 # Building and Packaging
 
 Different alternatives for building and packaging
