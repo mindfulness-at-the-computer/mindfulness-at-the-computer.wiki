@@ -1,21 +1,25 @@
-This page contains research done into different alternatives for building and packaging
+Technical research for the application
 
 
-# PyInstaller
+# Building and Packaging
+
+Different alternatives for building and packaging
+
+## PyInstaller
 
 [PyInstaller](http://www.pyinstaller.org/) can be used to build executable files
 
 You have to be using the platform that you are building the executables for
 
-# py2exe
+## py2exe
 
 http://www.py2exe.org/
 
-# cx_freeze
+## cx_freeze
 
 https://anthony-tuininga.github.io/cx_Freeze/
 
-# AppImage
+## AppImage
 
 Maybe not the best solution:
 
