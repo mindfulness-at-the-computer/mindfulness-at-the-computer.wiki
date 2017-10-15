@@ -1,14 +1,14 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
 
+* Inspiring quotes etc together with the rest reminders
+  * Allow images instead of quotes, or create a third tab for just images?
+  * Add a nice and simple gradient background for the quotes?
 * Mindful walking when leaving the computer - This would work well since resting is always going away from the computer
 * Hovering or clicking on the text (i, o) for switching
 * Storing alternate breathing timings for easy switching
 * Add inline help text for new users
 * Put rest reminder progress bar in the status bar
-* Inspiring quotes etc together with the rest reminders
-  * Allow images instead of quotes, or create a third tab for just images?
-  * Add a nice and simple gradient background for the quotes?
 * Insights into what is important with using the computer:
   * contributing
   * happy sitting here
