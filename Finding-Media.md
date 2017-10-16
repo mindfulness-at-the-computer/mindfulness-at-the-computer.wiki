@@ -1,3 +1,4 @@
+This page contains suggestions of where to find icons, fonts, images, etc. Please remember to check the license to see if attribution is required
 
 ## Icons
 
