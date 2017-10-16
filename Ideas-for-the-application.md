@@ -1,6 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
-
+* Always on top of other windows
 * Inspiring quotes etc together with the rest reminders
   * Allow images instead of quotes, or create a third tab for just images?
   * Add a nice and simple gradient background for the quotes?
