@@ -9,3 +9,5 @@ Lists of applications:
 * https://buddhism.stackexchange.com/questions/8257/what-buddhist-software-is-there
 
 
+Other interesting applications:
+* https://insighttimer.com
