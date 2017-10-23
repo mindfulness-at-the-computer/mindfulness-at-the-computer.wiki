@@ -10,6 +10,11 @@ Technical research for the application
   * Simple description of any widget, i.e. answering the question "What's This?
 * http://doc.qt.io/qt-5/qstyle.html
 
+## Example projects
+
+* **https://github.com/altendky/graham**
+* https://github.com/search?l=Python&q=stars%3A%3E1&s=stars&type=Repositories
+
 
 # Building and Packaging
 
