@@ -43,3 +43,7 @@ Maybe not the best solution:
 https://github.com/probonopd/AppImages/tree/master/recipes
 
 https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages
+
+## Documentation
+
+Switching to RST? http://docs.python-guide.org/en/latest/writing/documentation/
