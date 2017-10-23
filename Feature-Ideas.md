@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* Horizontal breathing columns as an option
 * Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
 * Always on top of other windows
 * Inspiring quotes etc together with the rest reminders
