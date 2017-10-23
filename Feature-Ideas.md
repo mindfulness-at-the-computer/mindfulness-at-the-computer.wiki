@@ -1,11 +1,14 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* Choosing a different directory for user files (to make it easier to backup)
 * Horizontal breathing columns as an option
 * Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
 * Always on top of other windows
 * Inspiring quotes etc together with the rest reminders
   * Allow images instead of quotes, or create a third tab for just images?
   * Add a nice and simple gradient background for the quotes?
+* When switching on the breathing notification, show the notification
+* Presets for easy switching between time intervals
 * Mindful walking when leaving the computer - This would work well since resting is always going away from the computer
 * Hovering or clicking on the text (i, o) for switching
 * Storing alternate breathing timings for easy switching
@@ -24,4 +27,5 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * Audio
 * List of "Bells of mindfulness" - things that can be used for us to remember to come back to ourselves - either as wisdom or in it's own area. These can be things that would normally stress a person
 * Clicking on the notification to continue with the next phrase, or to randomize
+* For x11: add hover functionality for the systray. https://stackoverflow.com/questions/21795919/how-to-catch-the-mousehover-event-for-qsystemtrayicon
 
