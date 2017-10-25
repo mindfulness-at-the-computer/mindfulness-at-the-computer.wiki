@@ -15,3 +15,5 @@ These are organizations that may be interested in the application and where we c
 * http://bluehackers.org/
 * https://www.if-me.org/
 * https://wkup.org/contact/ - Email sent 2017-10-12
+* https://discourse.suttacentral.net/c/the-watercooler
+
