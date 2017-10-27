@@ -8,4 +8,5 @@ Anyone with a github login can edit and contribute to this wiki
 
 Person | Skills | Project Roles | Timezone 
 --- | --- | --- | ---
-[Tord](https://github.com/SunyataZero) | Python, Qt | Design, programming | UTC+1
+[Tord](https://github.com/SunyataZero) | Python, Qt | Design, programming, docs | UTC+1
+[Andy](https://github.com/andy5995/) | C, | Docs, | UTC-?
