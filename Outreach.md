@@ -7,6 +7,7 @@ Below is a list of postings/pages that we have made on websites to (1) advertise
 * [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha)
 * [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha)
 * AlternativeTo - TDB
+* Coding for Social Good - TBD
 
 These are organizations that may be interested in the application and where we could spread the word:
 
