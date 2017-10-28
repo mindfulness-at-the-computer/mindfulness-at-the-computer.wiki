@@ -6,7 +6,7 @@ Below is a list of postings/pages that we have made on websites to (1) advertise
 * [MatC page @ OpenHub](https://www.openhub.net/p/mindfulness-at-the-computer)
 * [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha)
 * [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha)
-* AlternativeTo - TDB
+* AlternativeTo - TDB - "Can I add not released apps / websites / software to the site? --- If the app is in closed beta or just announced we do not accept it. If the app is in open beta or "kind of easy" to get access to we will probably accept it."
 * Coding for Social Good - TBD
 
 These are organizations that may be interested in the application and where we could spread the word:
