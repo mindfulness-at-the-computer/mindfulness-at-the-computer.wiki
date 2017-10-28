@@ -8,7 +8,6 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
   * Allow images instead of quotes, or create a third tab for just images?
   * Add a nice and simple gradient background for the quotes?
 * When switching on the breathing notification, show the notification
-* Presets for easy switching between time intervals
 * Mindful walking when leaving the computer - This would work well since resting is always going away from the computer
 * Hovering or clicking on the text (i, o) for switching
 * Storing alternate breathing timings for easy switching
@@ -28,4 +27,9 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * List of "Bells of mindfulness" - things that can be used for us to remember to come back to ourselves - either as wisdom or in it's own area. These can be things that would normally stress a person
 * Clicking on the notification to continue with the next phrase, or to randomize
 * For x11: add hover functionality for the systray. https://stackoverflow.com/questions/21795919/how-to-catch-the-mousehover-event-for-qsystemtrayicon
+
+
+### Removed
+* Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
+
 
