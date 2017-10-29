@@ -1,5 +1,8 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* Audio
+* Update icon to show if we are taking a break (how to do this? should be pretty clear and easy to see)
+* Bold for important actions (ex: take break now, close and reset timer)
 * Choosing a different directory for user files (to make it easier to backup)
 * Horizontal breathing columns as an option
 * Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
@@ -23,13 +26,12 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * Automating when certain phrases are activated
   * Time of day
   * Day of week
-* Audio
 * List of "Bells of mindfulness" - things that can be used for us to remember to come back to ourselves - either as wisdom or in it's own area. These can be things that would normally stress a person
 * Clicking on the notification to continue with the next phrase, or to randomize
 * For x11: add hover functionality for the systray. https://stackoverflow.com/questions/21795919/how-to-catch-the-mousehover-event-for-qsystemtrayicon
+* Fullscreen of breathing area when breathing
 
 
 ### Removed
 * Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
-
 
