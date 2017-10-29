@@ -8,11 +8,16 @@ Happy, Safe | May I be peaceful, happy, and safe | -
 Aware of Body | Aware of my body, I breathe in | Aware of my body, I breathe out
 Caring, Relaxing | Breathing in, I care for my body | Breathing out, I relax my body
 
+Types of breathing phrases:
+* Loving kindness for self
+* Loving kindness for others
+* Going back to the body - important because we sit so long in front of the computer and easily loose touch with our bodies
+* Mindfulness of the in and out breath
+* ____
 
 ## Suggestions for new phrases to add
 * May I be well in body and mind
 * Breathing in I am aware of my body | Breathing out I am aware of my body
-
 
 
 # Rest Actions
@@ -28,7 +33,14 @@ Eating a healthy snack | oranges-with-flower.png
 Slow Mindful walking inside | footprint.png
 Taking a walk outside | boots-and-autumn-leaves.png
 
+Types of rest actions:
+* Walking
+* Going outside
+* Staying hydrated (water, tea) - this is important
+* Healthy food (fruit)
+* ____
+
 ## Suggestions for new actions to add
 
-* 
+* ____
 
