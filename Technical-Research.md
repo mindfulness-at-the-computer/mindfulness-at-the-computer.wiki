@@ -1,7 +1,7 @@
 Technical research for the application
 
 
-# Qt
+## Qt
 
 * http://doc.qt.io/qt-5/qerrormessage.html
 * QToolTip
@@ -10,31 +10,31 @@ Technical research for the application
   * Simple description of any widget, i.e. answering the question "What's This?
 * http://doc.qt.io/qt-5/qstyle.html
 
-## Example projects
+### Example PyQt projects
 
 * **https://github.com/altendky/graham**
 * https://github.com/search?l=Python&q=stars%3A%3E1&s=stars&type=Repositories
 * https://github.com/altendky/st
 
-# Building and Packaging
+## Building and Packaging
 
 Different alternatives for building and packaging
 
-## PyInstaller
+### PyInstaller
 
 [PyInstaller](http://www.pyinstaller.org/) can be used to build executable files
 
 You have to be using the platform that you are building the executables for
 
-## py2exe
+### py2exe
 
 http://www.py2exe.org/
 
-## cx_freeze
+### cx_freeze
 
 https://anthony-tuininga.github.io/cx_Freeze/
 
-## AppImage
+### AppImage
 
 Maybe not the best solution:
 
@@ -47,3 +47,9 @@ https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages
 ## Documentation
 
 Switching to RST? http://docs.python-guide.org/en/latest/writing/documentation/
+
+## Testing
+
+https://www.slant.co/versus/9148/9149/~unittest_vs_pytest
+
+
