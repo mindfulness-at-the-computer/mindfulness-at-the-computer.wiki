@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* **Alternative breathing visualizations**
 * Audio
 * Update icon to show if we are taking a break (how to do this? should be pretty clear and easy to see)
 * Bold for important actions (ex: take break now, close and reset timer)
