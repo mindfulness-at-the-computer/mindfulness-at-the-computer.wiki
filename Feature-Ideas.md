@@ -1,7 +1,8 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* Set a custom image for the breathing notifications (Qt 5.9 supports this)
 * **Alternative breathing visualizations**
-* Audio
+* **Audio**
 * Update icon to show if we are taking a break (how to do this? should be pretty clear and easy to see)
 * Bold for important actions (ex: take break now, close and reset timer)
 * Choosing a different directory for user files (to make it easier to backup)
