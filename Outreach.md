@@ -21,7 +21,10 @@ These are organizations that may be interested in the application and where we c
 
 ### Examples of what you can write
 
+#### <= 140 characters
 > Mindfulness at the Computer is a free software application for people spending many hours in front of the computer https://sunyatazero.github.io/mindfulness-at-the-computer/
+
+> This application may help you remain mindful of your breathing if you spend a lot of time in front of the computer: https://sunyatazero.github.io/mindfulness-at-the-computer/
 
 > 
 
