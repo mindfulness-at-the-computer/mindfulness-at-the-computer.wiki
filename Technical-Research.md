@@ -3,6 +3,7 @@ Technical research for the application
 
 ## Qt
 
+* http://doc.qt.io/qt-5/desktop-integration.html
 * http://doc.qt.io/qt-5/qerrormessage.html
 * QToolTip
   * Tool tips (balloon help) for any widget
