@@ -12,10 +12,11 @@ Types of breathing phrases:
 * Loving kindness for self
 * Loving kindness for others
 * Going back to the body - important because we sit so long in front of the computer and easily loose touch with our bodies
-* Mindfulness of the in and out breath
+* Mindfulness of the in and out breat
 * ____
 
 ## Suggestions for new phrases to add
+* Resting in self-compassion
 * May I be well in body and mind
 * Breathing in I am aware of my body | Breathing out I am aware of my body
 
