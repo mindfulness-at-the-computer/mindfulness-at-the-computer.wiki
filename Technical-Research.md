@@ -18,7 +18,8 @@ https://stackoverflow.com/questions/24090239/qwidget-window-disappears
   * Tool tips (balloon help) for any widget
 * QWhatsThis
   * Simple description of any widget, i.e. answering the question "What's This?
-* http://doc.qt.io/qt-5/qstyle.html
+* http://doc.qt.io/qt-5/stylesheet-reference.html
+  * http://doc.qt.io/qt-5/qstyle.html
 
 ### Example PyQt projects
 
