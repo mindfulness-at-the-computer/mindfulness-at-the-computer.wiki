@@ -1,6 +1,15 @@
 Technical research for the application
 
 
+## Python
+
+### Programming mistake 1
+Using a local var for objects that we want to remain after the end of the method
+
+https://stackoverflow.com/questions/24090239/qwidget-window-disappears
+
+> you need to store object of newly created window in a member variable, other wise as soon as the method finishes with the execution, local variables will be destroyed by the Python Garbage Collector.
+
 ## Qt
 
 * http://doc.qt.io/qt-5/desktop-integration.html
