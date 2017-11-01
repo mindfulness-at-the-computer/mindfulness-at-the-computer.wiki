@@ -20,6 +20,7 @@ https://stackoverflow.com/questions/24090239/qwidget-window-disappears
   * Simple description of any widget, i.e. answering the question "What's This?
 * http://doc.qt.io/qt-5/stylesheet-reference.html
   * http://doc.qt.io/qt-5/qstyle.html
+* Tracking user inactivity: https://stackoverflow.com/questions/21901394/qt-track-when-a-user-has-been-idle-from-the-computer
 
 ### Example PyQt projects
 
