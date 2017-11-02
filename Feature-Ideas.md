@@ -3,6 +3,7 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * Short forced rests (cmp "RSI Break" short breaks)
 * Set a custom image for the breathing notifications (Qt 5.9 supports this)
 * **Alternative breathing visualizations**
+  * Inspiration: https://itunes.apple.com/us/app/breathe-relaxation-and-breath-training/id1106998959?mt=8
 * **Audio**
 * Update icon to show if we are taking a break (how to do this? should be pretty clear and easy to see)
 * Bold for important actions (ex: take break now, close and reset timer)
