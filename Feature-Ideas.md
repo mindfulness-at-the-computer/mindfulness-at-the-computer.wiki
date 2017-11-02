@@ -37,4 +37,4 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 
 ### Removed
 * Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
-
+  * Presets could be for all the settings, so everything is switched at the same time
