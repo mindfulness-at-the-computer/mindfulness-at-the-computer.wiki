@@ -6,8 +6,15 @@ Anyone with a github login can edit and contribute to this wiki
 
 ## People involved
 
-Person | Skills | Project Roles | Timezone 
+Person | Skills | Project Roles | Timezone
 --- | --- | --- | ---
 [Tord](https://github.com/SunyataZero) | Python, Qt | Design, programming, docs | UTC+1
 [Andy](https://github.com/andy5995/) | C, Git, Github | Docs, | UTC-?
 [9artsdragon](https://github.com/9artsdragon) | Html, CSS, Design | Web site design and development | UTC-?
+
+Person | OS 
+--- | ---
+Tord | Lubuntu (Ubuntu + LXDE) 16.04 64-bit
+Andy | 
+9artsdragon | 
+Finn | MacOS 10.12.6
