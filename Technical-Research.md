@@ -19,7 +19,7 @@ https://stackoverflow.com/questions/24090239/qwidget-window-disappears
 * QWhatsThis
   * Simple description of any widget, i.e. answering the question "What's This?
 * http://doc.qt.io/qt-5/stylesheet-reference.html
-  * http://doc.qt.io/qt-5/qstyle.html
+  * ~~http://doc.qt.io/qt-5/qstyle.html~~ - we probably don't want to change this as the default is that the style best suited for the platform is chosen. (But we can use QStyleSheet)
 * Tracking user inactivity: https://stackoverflow.com/questions/21901394/qt-track-when-a-user-has-been-idle-from-the-computer
 
 ### Example PyQt projects
