@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* GUI: Breathing in and out text in between the in and out breathing columns (creating some vertical distance between the columns)
 * Short forced rests (cmp "RSI Break" short breaks)
 * Set a custom image for the breathing notifications (Qt 5.9 supports this)
 * **Alternative breathing visualizations**
