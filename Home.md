@@ -27,5 +27,6 @@ Person | OS
 --- | ---
 Tord | Lubuntu (Ubuntu + LXDE) 16.04 64-bit
 Andy | 
-9artsdragon | 
+Anu | Windows 8
 Finn | MacOS 10.12.6
+ssi112 | Windows 7, Windows 10
