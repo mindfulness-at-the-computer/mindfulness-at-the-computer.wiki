@@ -45,5 +45,5 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 ### Application problems
 
 * One problem is that the user may not wait until her next natural in breath when seeing the breathing "popup" dialog
-* ____
-
+* Maybe too much focus on the length of the in- and out-breath
+* 
