@@ -24,6 +24,7 @@ Precondition: Rest reminder activated (main window with rest reminder visible)
 2. UI action: User clicks on "Close"
 3. 
 
+User clicks on close and disable rest reminders
 
 ### Breathing Widget
 
