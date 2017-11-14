@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* **After coming back from a break: User can select a new breathing phrase from a combobox (or other widget)**
 * Showing the number of seconds, to allow people to count the in and out breaths
 * Gatha for rest activity (ex making tea gatha)
 * Mindful walking when leaving the computer - This would work well since resting is always going away from the computer
