@@ -20,6 +20,9 @@ Types of breathing phrases:
 * May I be well in body and mind
 * Breathing in I am aware of my body | Breathing out I am aware of my body
 * Resting in self-compassion
+* Breathing with 5 skandhas and sending positive energy to self (in) and another person/persons (out)
+  * example: Breathing in i care for my body, Breathing out i care for my dad's body
+  * The 5 skandhas are: Body, Feelings, Perceptions, Mental Formations, Consciousness
 
 
 # Rest Actions
