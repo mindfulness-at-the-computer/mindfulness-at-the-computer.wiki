@@ -76,4 +76,4 @@ Switching to RST? http://docs.python-guide.org/en/latest/writing/documentation/
 
 https://www.slant.co/versus/9148/9149/~unittest_vs_pytest
 
-
+Testing debian packages built with Travis: http://travis.debian.net/
