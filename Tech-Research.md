@@ -72,8 +72,20 @@ https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages
 
 Switching to RST? http://docs.python-guide.org/en/latest/writing/documentation/
 
-## Testing
+## Automated testing
 
 https://www.slant.co/versus/9148/9149/~unittest_vs_pytest
+
+https://stackoverflow.com/questions/1616228/pyqt-gui-testing
+
+### unittest
+
+At the time of writing we are using unittest rather than pytest. The reasons for this choice:
+* unittest is included in the standard library for Python
+  * this means that extra dependencies does not have to be added which makes the build process easier
+
+### pytest
+
+
 
 Testing debian packages built with Travis: http://travis.debian.net/
