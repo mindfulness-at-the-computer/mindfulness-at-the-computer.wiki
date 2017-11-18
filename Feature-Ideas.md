@@ -7,6 +7,7 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * Gatha for rest activity (ex making tea gatha)
 * Mindful walking when leaving the computer - This would work well since resting is always going away from the computer
 * GUI: Show date and/or time in the breathing graphics view?
+  * maybe hour
 * GUI: Breathing in and out text in between the in and out breathing columns (creating some vertical distance between the columns)
 * Short forced rests (cmp "RSI Break" short breaks)
 * Set a custom image for the breathing notifications (Qt 5.9 supports this)
