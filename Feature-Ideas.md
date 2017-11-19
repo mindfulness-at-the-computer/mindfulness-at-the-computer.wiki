@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* **Mindfulness of body, feelings, mental formations, conciousness**
 * **Setting a minimum time for a break** (starts to count from the time that the user presses the first button)
 * Dialog: "Are you sure want to exit?" User can instead choose to disable rest and/or breathing reminders
 * **After coming back from a break: User can select a new breathing phrase from a combobox (or other widget)**
