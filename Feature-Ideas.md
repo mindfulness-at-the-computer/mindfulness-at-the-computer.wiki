@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
 
+* Empathy with user before breathing
 * Gatha for rest activity (ex making tea gatha)
 * **Mindfulness of body, feelings, mental formations, conciousness**
 * **Setting a minimum time for a break** (starts to count from the time that the user presses the first button)
