@@ -21,15 +21,15 @@ Precondition: Rest reminder activated (main window with rest reminder visible)
 
 #### Sequence C
 1. Feeling: User is restless and wants to continue working at the computer
-2. UI action: User clicks on "Close"
+2. UI action: User clicks on "Close" or "Skip"
 3. 
 
 User clicks on close and disable rest reminders
 
 ### Breathing Widget
 
-### Breathing dialog
+User is focused on _______
 
+### Breathing Dialog
 
-
-
+User is focused on _______
