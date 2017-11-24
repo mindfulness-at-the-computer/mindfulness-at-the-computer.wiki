@@ -28,7 +28,17 @@ User clicks on close and disable rest reminders
 
 ### Breathing Widget
 
-User is focused on _______
+User is focused on:
+* following the in- and out-breath
+* breathing phrase
+
+issue: it might be difficult to focus on both the breathing bar and the phrase at the same time, to increase the focus on the phrases we might want to:
+* make the phrases larger
+* make the phrases more dynamic/changing
+* make the breathing graphic smaller
+* make the breathing graphic have different colors depending on whether the user is breathing in or out
+
+idea: using the very same widget for the breathing widget inside the main window as for the dialog (below)
 
 ### Breathing Dialog
 
