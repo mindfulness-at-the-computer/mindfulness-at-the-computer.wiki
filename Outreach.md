@@ -1,5 +1,6 @@
 Below is a list of postings/pages that we have made on websites to (1) advertise for people joining the project or (2) spreading the applications and get more users or feedback
 
+* https://theartofmindfulprogramming.com/ - TBD
 * https://psychcentral.com/resources/ - TBD
 * https://www.openhub.net/ - TBD
 * [Listed on up-for-grabs](http://up-for-grabs.net)
