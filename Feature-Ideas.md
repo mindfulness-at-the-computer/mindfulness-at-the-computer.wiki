@@ -1,4 +1,4 @@
-Brain storming, new features, etc. Please use the contact info at the bottom of [this page](https://sunyatazero.github.io/mindfulness-at-the-computer/) if you have suggestions
+Brain storming, new features, etc
 
 * Empathy with user before breathing
 * Gatha for rest activity (ex making tea gatha)
@@ -11,15 +11,12 @@ Brain storming, new features, etc. Please use the contact info at the bottom of 
 * GUI: Show date and/or time in the breathing graphics view?
   * maybe hour
 * GUI: Breathing in and out text in between the in and out breathing columns (creating some vertical distance between the columns)
-* Short forced rests (cmp "RSI Break" short breaks)
-* Set a custom image for the breathing notifications (Qt 5.9 supports this)
 * Alternative breathing visualizations
   * Inspiration: https://itunes.apple.com/us/app/breathe-relaxation-and-breath-training/id1106998959?mt=8
 * Audio
 * Update icon to show if we are taking a break (how to do this? should be pretty clear and easy to see)
 * Bold for important actions (ex: take break now, close and reset timer)
 * Choosing a different directory for user files (to make it easier to backup)
-* Horizontal breathing columns as an option
 * Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
 * Always on top of other windows
 * Inspiring quotes etc together with the rest reminders
