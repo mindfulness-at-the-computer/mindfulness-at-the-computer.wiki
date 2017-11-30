@@ -1,5 +1,5 @@
 
-* Stillness Buddy
+* Stillness Buddy - [videos](https://www.youtube.com/channel/UCgw-OdeyaRgwKJMX3pXQBUw)
 * https://twitter.com/tinycarebot
 * https://addons.mozilla.org/en-US/firefox/addon/BellOfMindfulness/
 * RSI break: https://github.com/KDE/rsibreak
