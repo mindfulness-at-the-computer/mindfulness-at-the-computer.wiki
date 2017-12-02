@@ -1,5 +1,6 @@
 Brain storming, new features, etc
 
+* Sequences of breathing phrases as an alternative rest action or guided meditation
 * Empathy with user before breathing
 * Gatha for rest activity (ex making tea gatha)
 * **Mindfulness of body, feelings, mental formations, conciousness**
