@@ -1,5 +1,6 @@
 Brain storming, new features, etc
 
+* Darken the background when starting breathing (pressing "in") until closing the dialog
 * Darken the background when taking a break
 * Shortened breathing phrases (ex: in, out)
 * Sequences of breathing phrases as an alternative rest action or guided meditation
