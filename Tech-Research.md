@@ -44,6 +44,8 @@ self.tray_icon.show()
 
 Different alternatives for building and packaging
 
+https://blog.ionelmc.ro/2014/05/25/python-packaging/
+
 ### PyInstaller
 
 [PyInstaller](http://www.pyinstaller.org/) can be used to build executable files
@@ -78,6 +80,8 @@ https://www.slant.co/versus/9148/9149/~unittest_vs_pytest
 
 https://stackoverflow.com/questions/1616228/pyqt-gui-testing
 
+Testing debian packages built with Travis: http://travis.debian.net/
+
 ### unittest
 
 At the time of writing we are using unittest rather than pytest. The reasons for this choice:
@@ -87,5 +91,9 @@ At the time of writing we are using unittest rather than pytest. The reasons for
 ### pytest
 
 
+## CI
 
-Testing debian packages built with Travis: http://travis.debian.net/
+https://github.com/codecov/example-python
+
+https://github.com/audreyr/how-to/blob/master/python/use_coverage_with_unittest.rst
+
