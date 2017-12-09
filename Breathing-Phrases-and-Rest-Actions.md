@@ -16,6 +16,7 @@ Types of breathing phrases:
 * ____
 
 ## Suggestions for new phrases to add
+* Breathing in i contribute to the well-being of others, Breathing out i share in the well-being of others
 * Resting in self-compassion
 * May I be well in body and mind
 * Breathing in I am aware of my body | Breathing out I am aware of my body
