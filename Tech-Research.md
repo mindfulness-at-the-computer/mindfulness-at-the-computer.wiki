@@ -35,6 +35,7 @@ self.tray_icon.show()
 http://doc.qt.io/qt-5/audiooverview.html
 
 Alternatives:
+
 Class | Volume? | Problems
 ---|---|---
 QSound | No |
