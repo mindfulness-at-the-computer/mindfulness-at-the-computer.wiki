@@ -110,3 +110,10 @@ https://github.com/codecov/example-python
 
 https://github.com/audreyr/how-to/blob/master/python/use_coverage_with_unittest.rst
 
+
+## Branches
+
+https://softwareengineering.stackexchange.com/questions/133156/when-using-git-is-using-the-master-branch-for-active-development-advisable
+
+https://softwareengineering.stackexchange.com/questions/312022/the-trend-of-the-develop-branch-going-away
+
