@@ -30,6 +30,18 @@ self.tray_icon.contextMenu().popup(QtGui.QCursor.pos())
 self.tray_icon.show()
 ```
 
+### Audio
+
+http://doc.qt.io/qt-5/audiooverview.html
+
+Alternatives:
+Class | Volume? | Problems
+---|---|---
+QSound | No |
+QSoundEffect | Yes | Some (wav) files gives a short static noise and then the application crashes with "SIGSEGV"
+QMediaPlayer | Yes | No sound
+
+
 ## PyQt
 
 * Signals: http://pyqt.sourceforge.net/Docs/PyQt5/signals_slots.html#PyQt5.QtCore.pyqtSignal
