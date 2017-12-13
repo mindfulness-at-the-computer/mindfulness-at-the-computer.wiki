@@ -38,9 +38,9 @@ Alternatives:
 
 Class | Volume? | Problems
 ---|---|---
-QSound | No |
+QSound | No | Some (wav) files gives a static noise
 QSoundEffect | Yes | Some (wav) files gives a short static noise and then the application crashes with "SIGSEGV"
-QMediaPlayer | Yes | No sound
+QMediaPlayer | Yes | No sound, are we using it the right way?
 
 QMediaPlayer:
 
