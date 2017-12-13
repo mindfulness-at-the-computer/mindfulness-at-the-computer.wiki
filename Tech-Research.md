@@ -42,6 +42,18 @@ QSound | No |
 QSoundEffect | Yes | Some (wav) files gives a short static noise and then the application crashes with "SIGSEGV"
 QMediaPlayer | Yes | No sound
 
+QMediaPlayer:
+
+    media = QtMultimedia.QMediaContent(QtCore.QUrl.fromLocalFile(audio_path_str))
+    media_player = QtMultimedia.QMediaPlayer(self)
+    media_player.setMedia(media)
+    media_player.play()
+
+QSound:
+
+    QtMultimedia.QSound.play(audio_path_str)
+
+
 
 ## PyQt
 
