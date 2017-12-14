@@ -1,6 +1,6 @@
 Brain storming, new features, etc
 
-* Moving the cursor after a few seconds (this gives the user time to send a mouseup)
+* **Breathing dialog: Using a graphicsview directly as a window/dialog**
 * Darken the background when starting breathing (pressing "in") until closing the dialog
 * Darken the background when taking a break
 * Shortened breathing phrases (ex: in, out)
