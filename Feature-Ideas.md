@@ -1,5 +1,6 @@
 Brain storming, new features, etc
 
+* **given the following scenario: the user takes a break. When the user wants to return to work, he/she could (optionally) type in an intention to continue**
 * Systray: Open breathing dialog on left click (rather than the main window) 
 * Collection of phrases (that can for example be randomized)
   * Optionally: Sequential phrases
