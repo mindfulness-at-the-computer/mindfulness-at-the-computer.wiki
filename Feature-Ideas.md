@@ -1,5 +1,7 @@
 Brain storming, new features, etc
 
+* Collection of phrases (that can for example be randomized)
+  * Optionally: Sequential phrases
 * **Breathing dialog: Using a graphicsview directly as a window/dialog**
 * Darken the background when starting breathing (pressing "in") until closing the dialog
 * Darken the background when taking a break
