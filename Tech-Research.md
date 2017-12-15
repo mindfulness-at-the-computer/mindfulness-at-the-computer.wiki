@@ -22,6 +22,12 @@ https://stackoverflow.com/questions/24090239/qwidget-window-disappears
   * ~~http://doc.qt.io/qt-5/qstyle.html~~ - we probably don't want to change this as the default is that the style best suited for the platform is chosen. (But we can use QStyleSheet)
 * Tracking user inactivity: https://stackoverflow.com/questions/21901394/qt-track-when-a-user-has-been-idle-from-the-computer
 
+### QGraphicsTextItem
+
+https://stackoverflow.com/questions/37736412/set-qgraphicstextitem-text-contents-of-exact-height-and-width?rq=1
+
+https://stackoverflow.com/questions/47824717/qgraphicstextitem-increasing-size-equally-in-both-directions-left-and-right/
+
 ### Showing the systray (or other) menu programmatically
 
 This is possible to use but does not look nice in the GUI:
