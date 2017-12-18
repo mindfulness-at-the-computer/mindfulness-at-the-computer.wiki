@@ -1,14 +1,16 @@
 This page contains suggestions of where to find icons, fonts, images, etc. Please remember to check the license to see if attribution is required
 
+https://search.creativecommons.org/
+
 ## Icons
 
 https://www.iconfinder.com/
-
 
 ## Images
 
 pixabay
 
+https://publicdomainvectors.org/en/tag/svg
 
 ## Audio
 
