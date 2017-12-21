@@ -20,25 +20,12 @@ Types of breathing phrases:
 
 # Rest Actions
 
-Rest Action | Image
----|---
-Making a cup of tea | tea.png
-Stretching the arms | -
-Opening a window | window.png
-Watering the plants | -
-Cleaning/organizing your space | -
-Eating a healthy snack | oranges-with-flower.png
-Slow Mindful walking inside | footprint.png
-Taking a walk outside | boots-and-autumn-leaves.png
-
-Types of rest actions:
-* Walking
-* Going outside
-* Staying hydrated (water, tea) - this is important
-* Healthy food (fruit)
-* ____
+The default rest actions can be seen in the [`mc/model.py`](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py) file in the `populate_db_with_setup_data` function, (currently the rest actions can be located [here](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py#L620))
 
 ## Suggestions for new actions to add
 
+Types of rest actions:
+* Staying hydrated (water, tea) - this is important
+* Going outside
+* Fruit
 * ____
-
