@@ -10,3 +10,8 @@ Update:
 * Object construction (__init__ function)
 * more?
 
+
+Testing:
+* Without any database
+* With a database
+  * ideally several with different versions
