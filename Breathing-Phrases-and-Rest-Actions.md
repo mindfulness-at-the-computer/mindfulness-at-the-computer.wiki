@@ -1,21 +1,7 @@
 
 # Breathing Phrases
 
-Title | Breathing In | Breathing Out | Shortened ib | Shortened ob
----|---|---|---|---
-In, Out | Breathing in, I know I am breathing in | Breathing out, I know I am breathing out
-Aware of Body | Aware of my body, I breathe in | Aware of my body, I breathe out
-Caring, Relaxing | Breathing in, I care for my body | Breathing out, I relax my body
-Happy, Safe | May I be peaceful, happy, and safe | -
-Breathing in compassion (for myself), Breathing out compassion (to others) |
-Breathing in i share in the well-being of others, Breathing out i contribute to the well-being of others
-
-Types of breathing phrases:
-* Loving kindness for self
-* Loving kindness for others
-* Going back to the body - important because we sit so long in front of the computer and easily loose touch with our bodies
-* Mindfulness of the in and out breath
-* ____
+The default breathing phrases can be seen in the [`mc/model.py`](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py) file in the `populate_db_with_setup_data` function, (currently located [on this line](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py#L562))
 
 ## Suggestions for new phrases to add
 * Breathing for myself, breathing for others
@@ -25,6 +11,12 @@ Types of breathing phrases:
   * example: Breathing in i care for my body, Breathing out i care for my dad's body
   * The 5 skandhas are: Body, Feelings, Perceptions, Mental Formations, Consciousness
 
+Types of breathing phrases:
+* Loving kindness for self
+* Loving kindness for others
+* Going back to the body - important because we sit so long in front of the computer and easily loose touch with our bodies
+* Mindfulness of the in and out breath
+* ____
 
 # Rest Actions
 
