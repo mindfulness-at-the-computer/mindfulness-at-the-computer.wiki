@@ -7,7 +7,6 @@ Brain storming, new features, etc
 * Systray: Open breathing dialog on left click (rather than the main window) 
 * Collection of phrases (that can for example be randomized)
   * Optionally: Sequential phrases
-* **Breathing dialog: Using a graphicsview directly as a window/dialog**
 * Darken the background when starting breathing (pressing "in") until closing the dialog
 * Darken the background when taking a break
 * Shortened breathing phrases (ex: in, out)
