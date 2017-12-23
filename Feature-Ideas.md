@@ -1,5 +1,8 @@
 Brain storming, new features, etc
 
+* **In the new breathing interface:** Setting an intention (single phrase) that the user can breathe with. Two alternative implementations:
+  * Letting the phrase be static and the box/ellipse change size
+  * Letting the phrase change size and letting the box/ellipse have the same size
 * **given the following scenario: the user takes a break. When the user wants to return to work, he/she could (optionally) type in an intention to continue**
 * Systray: Open breathing dialog on left click (rather than the main window) 
 * Collection of phrases (that can for example be randomized)
