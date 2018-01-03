@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* **Walking meditation phrases for the rest**
 * Pausing breathing and rest notifications for a specified amount of time
 * **In the new breathing interface:** Setting an intention (single phrase) that the user can breathe with. Two alternative implementations:
   * Letting the phrase be static and the box/ellipse change size
