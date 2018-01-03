@@ -36,6 +36,10 @@ self.tray_icon.contextMenu().popup(QtGui.QCursor.pos())
 self.tray_icon.show()
 ```
 
+### Notifications
+
+https://wiki.archlinux.org/index.php/Desktop_notifications
+
 ### Audio
 
 http://doc.qt.io/qt-5/audiooverview.html
