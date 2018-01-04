@@ -6,6 +6,7 @@ Turkish |
 Spanish |
 French |
 German |
+Dutch |
 Chinese |
 Vietnamese |
 Swedish | SunyataZero
