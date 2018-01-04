@@ -8,7 +8,9 @@ Documentation manager | SunyataZero
 Release manager? |
 QA manager? |
 
-# Process documentation
+# Process
+
+The processes for the different management tasks are documented below
 
 ## Translations manager
 
