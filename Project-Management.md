@@ -2,7 +2,7 @@ These roles are all about responsibility without monopoly
 
 Management position | Contributor | What is done?
 ---|---|---
-Translations manager | yigitsever
+Translations manager | yigitsever | 
 Issue list manager | SunyataZero
 Documentation manager | SunyataZero
 Release manager? |
@@ -22,6 +22,11 @@ Once in a while i go through all of the issues
 * removing comments and updating the description with the removed information
 * Checking which people are assigned to issues and reaching out to them to check the status
 * 
+
+## Documentation manager
+
+Communicating with volunteers?
+
 
 
 
