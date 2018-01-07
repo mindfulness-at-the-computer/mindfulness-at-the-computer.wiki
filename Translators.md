@@ -4,7 +4,7 @@ We'd like to have at least two translators for each language (for reviews and re
 
 Language | Translator | Translator | Translator 
 ---|---|---|---
-Turkish |
+Turkish | yigitsever
 Spanish |
 French |
 German |
