@@ -1,6 +1,6 @@
 Below is a list of postings/pages that we have made on websites to (1) advertise for people joining the project or (2) spreading the applications and get more users or feedback
 
-* Breath Aware - TBD
+* [ ] Breath Aware - TBD
 * [Pycoders weekly](http://pycoders.com/submissions/) - TBD
 * [WakeUp FB group](https://www.facebook.com/groups/31810994336/about/) - TBD
 * https://theartofmindfulprogramming.com/ - TBD
