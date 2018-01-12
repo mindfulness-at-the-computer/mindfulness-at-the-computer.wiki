@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Dark Theme
 * Waiting for a time period specified in the rest notification window
 * **Walking meditation phrases for the rest**
 * Pausing breathing and rest notifications for a specified amount of time
