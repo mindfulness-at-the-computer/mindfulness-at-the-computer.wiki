@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* In the rest reminders: "I have just taken a break"
 * Dark Theme
 * Waiting for a time period specified in the rest notification window
 * **Walking meditation phrases for the rest**
