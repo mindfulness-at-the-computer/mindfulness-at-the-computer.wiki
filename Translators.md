@@ -12,3 +12,7 @@ Dutch | mbed67
 Chinese |
 Vietnamese |
 Swedish | SunyataZero
+Arabic |
+Chinese Traditional |
+Chinese Simplified |
+
