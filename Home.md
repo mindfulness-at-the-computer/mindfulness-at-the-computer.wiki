@@ -4,8 +4,8 @@ You can find pages in the area to the right
 
 What makes the wiki different from the `docs/` directory?
 * The wiki is easier to edit (open to non-collaborators)
-* The wiki holds information that changes more often
 * The wiki is "more informal", while the `docs/` directory is more formal
+* The wiki holds information that changes more often
 
 ## Editing guidelines
 
