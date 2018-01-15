@@ -2,3 +2,7 @@
 
 -Andy
 
+
+> The project really stands out on first-contributions type of lists because of its overwhelming friendliness
+
+-Yigit
