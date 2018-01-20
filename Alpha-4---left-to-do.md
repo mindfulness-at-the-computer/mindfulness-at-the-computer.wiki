@@ -8,3 +8,10 @@
     * Add a third window/dialog?
   * Showing a notification one minute before and then also 10 seconds before, with options of skipping or delaying (as now). For the second dialog the user must make a choice, otherwise the rest dialog will automatically be shown. This approach is similar to a pomodoro application that i've used on my phone which has an audio notification one minute before and then starts counting down when ten seconds remain
   * Showing a notification one minute before (as in option 2 above) and then a notification when the time is up, and this dialog is not automatically closed so that the user has to select an option for it to go away
+
+### Rest notifications
+
+* Audio
+* Notifications
+  * system notifications
+* 
