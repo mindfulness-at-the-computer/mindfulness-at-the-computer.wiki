@@ -27,6 +27,9 @@ These are organizations that may be interested in the application and where we c
 * https://wkup.org/contact/ - Email sent 2017-10-12
 * https://discourse.suttacentral.net/c/the-watercooler
 
+Websites listing free software:
+* https://directory.fsf.org/wiki/Main_Page - TBD
+
 ### Examples of what you can write
 
 #### <= 140 characters
