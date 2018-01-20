@@ -22,7 +22,7 @@ Features:
 * Rest
 * Wait (one minute)
 * Skip / Reset timer
-* 
+* Checking in with the body - the problem with always using this is that we may not be able to trust our bodies, there is still a health benefit of standing up at least every 30 minutes. On the other hand the user might just stand up briefly instead of taking a "full break"
 
 ### Our Design
 
