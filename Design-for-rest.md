@@ -1,5 +1,9 @@
 
-### Research
+### User resesarch
+
+> New science shows very persuasively that standing up about every 20 minutes, even for only a minute or two, reduces your risks of developing diabetes and heart disease.
+
+### Design Research
 
 #### Gnome Pomodoro
 
