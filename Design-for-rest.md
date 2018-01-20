@@ -32,4 +32,26 @@ Features:
 
 Difference from pomodoro: We are not as static with the time of the rest or the time of the work at the computer, but esp. the rest
 
+rtt: rest timer timeout
 
+#### Design 1
+
+##### 70s before rtt
+Rest now
+
+##### 15s before rtt
+Dountdown, or breathing???
+
+##### rtt
+Rest dialog shown (with rest actions)
+
+#### Design 1
+
+##### 70s before rtt
+{Rest now}, {Wait}, {Skip}. Duration: 10 s
+
+##### rtt
+
+alt 1: {Rest now}, {Wait}, {Skip}. Duration: Indef.
+
+alt 2: systray icon blinking
