@@ -17,6 +17,7 @@ Features:
 * Systray
   * Blinking systray icon
   * Changing color of icon or part of icon
+  * progressbar in the systray
 * Custom notification
 * System notification
 * Audio (we don't want to rely on this exclusively)
