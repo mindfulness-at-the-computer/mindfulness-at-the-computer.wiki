@@ -1,8 +1,9 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Showing the number of minutes since the last break
+* Show length of breaks together with the breathing history
 * Showing a small progress bar for resting in the systray icon
 * Breathing notification setting to be in sync (or just before) rest reminders
-* Show length of breaks together with the breathing history
 * In the rest reminders: "I have just taken a break"
 * Dark Theme
 * Waiting for a time period specified in the rest notification window
