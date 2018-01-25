@@ -3,15 +3,16 @@
   * Using the first breathing phrase in the list (default is "breathing in i know i am breathing in")
   * Using a custom text like "smile!", "breathe", or similar
 * Review and update the settings design
-* Rest notifications
-  * Show a notification one minute before and then show the rest window?
-    * Add a third window/dialog?
-  * Showing a notification one minute before and then also 10 seconds before, with options of skipping or delaying (as now). For the second dialog the user must make a choice, otherwise the rest dialog will automatically be shown. This approach is similar to a pomodoro application that i've used on my phone which has an audio notification one minute before and then starts counting down when ten seconds remain
-  * Showing a notification one minute before (as in option 2 above) and then a notification when the time is up, and this dialog is not automatically closed so that the user has to select an option for it to go away
+* [x] Rest notifications
 
-### Rest notifications
 
-* Audio
-* Notifications
-  * system notifications
-* 
+Concrete:
+* adding a display that shows the flow of the application reminders (breathing notification and dialog and perhaps the rest as well)
+  * (maybe text-based or graphics-based)
+  * this display can be shown in the settings window and/or the interactive wizard
+  * in wizard: when the user changes the settings the flow diagram/display changes as well
+* adding the option of disabling the breathing dialog
+  * default the breathing dialog is not shown??
+* creating a better intro wizard
+  * perhaps showing the wizard on each startup until the user chooses to not see it?
+
