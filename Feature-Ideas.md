@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* **Different phrases for the breathing notification and for the dialog**
 * Showing the number of minutes since the last break
 * Show length of breaks together with the breathing history
 * Showing a small progress bar for resting in the systray icon
