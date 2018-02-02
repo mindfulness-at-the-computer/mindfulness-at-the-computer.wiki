@@ -3,7 +3,6 @@
   * Using the first breathing phrase in the list (default is "breathing in i know i am breathing in")
   * Using a custom text like "smile!", "breathe", or similar
 * Review and update the settings design
-* [x] Rest notifications
 
 
 Concrete:
