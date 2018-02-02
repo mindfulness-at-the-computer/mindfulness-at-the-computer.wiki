@@ -25,8 +25,9 @@ Once in a while i go through all of the issues
 
 ## Documentation manager
 
-Communicating with volunteers?
+## Communicating with volunteers?
 
+Do we want a special person for this?
 
 
 
