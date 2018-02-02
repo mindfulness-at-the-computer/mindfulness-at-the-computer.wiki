@@ -19,6 +19,7 @@ The processes for the different management tasks are documented below
 Once in a while i go through all of the issues
 * looking at the labels, and adding/removing if needed
   * and even creating new labels if i see the need in several issues
+* looking at the milestones
 * removing comments and updating the description with the removed information
 * Checking which people are assigned to issues and reaching out to them to check the status
 * 
