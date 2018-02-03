@@ -21,11 +21,12 @@ All rest-related windows are in dark gray or black
 
 Options:
 * Rest
-* 
+* Breahting notification
+* Custom queue
 
 ***
 
 Remaining issues:
-* How much freedom do we want to give to the user
+* How much freedom do we want to give to the user?
 * 
 
