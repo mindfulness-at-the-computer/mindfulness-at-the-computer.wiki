@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* In the breathing notification popup: Showing a single-pixel-height "progress bar" with the amount of time left until the popup closes/disappears, to help the user focus
 * Ensuring that the application works on systems without a systray
 * **Allowing the user to select a different directory where files are saved**
 * **Different phrases for the breathing notification and for the dialog**
