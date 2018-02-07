@@ -11,7 +11,8 @@ Spanish |
 French |
 German |
 Dutch | mbed67
-Chinese | sinocelt
+Chinese Traditional | sinocelt | hoveronica
+Chinese Simplified | sinocelt
 Vietnamese |
 Swedish | SunyataZero
 Arabic |
