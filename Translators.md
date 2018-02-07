@@ -11,7 +11,7 @@ Spanish |
 French |
 German |
 Dutch | mbed67
-Chinese |
+Chinese | sinocelt
 Vietnamese |
 Swedish | SunyataZero
 Arabic |
