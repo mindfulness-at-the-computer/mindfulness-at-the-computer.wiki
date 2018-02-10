@@ -9,8 +9,8 @@ Concrete:
 * [x] adding a display that shows the flow of the application reminders (breathing notification and dialog and perhaps the rest as well)
   * this display can be shown in the settings window and/or the interactive wizard
   * when the user changes the settings the flow diagram/display changes as well
-* adding the option of disabling the breathing dialog
+* Alpha 5: adding the option of disabling the breathing dialog
   * default the breathing dialog is not shown??
-* creating a better intro wizard
+* [x] creating a better intro wizard
   * perhaps showing the wizard on each startup until the user chooses to not see it?
 
