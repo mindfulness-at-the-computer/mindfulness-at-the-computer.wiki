@@ -12,5 +12,5 @@ Concrete:
 * Alpha 5: adding the option of disabling the breathing dialog
   * default the breathing dialog is not shown??
 * [x] creating a better intro wizard
-  * perhaps showing the wizard on each startup until the user chooses to not see it?
+* Alpha 5: perhaps showing the wizard on each startup until the user chooses to not see it?
 
