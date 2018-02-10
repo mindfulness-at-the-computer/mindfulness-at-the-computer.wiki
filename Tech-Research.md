@@ -123,6 +123,10 @@ At the time of writing we are using unittest rather than pytest. The reasons for
 * unittest is included in the standard library for Python
   * this means that extra dependencies does not have to be added which makes the build process easier
 
+#### unittest.mock
+
+https://www.pythonsheets.com/notes/python-tests.html
+
 ### pytest
 
 
