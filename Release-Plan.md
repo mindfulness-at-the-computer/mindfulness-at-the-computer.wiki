@@ -1,3 +1,7 @@
+### Alpha 4 - left to do
+
+### Alpha 5 - left to do
+
 * Alpha 5: Decide on what text to show in the breathing notifications
   * Using the active breathing phrase (as now)
   * Using the first breathing phrase in the list (default is "breathing in i know i am breathing in")
@@ -14,3 +18,4 @@ Concrete:
 * [x] creating a better intro wizard
 * Alpha 5: perhaps showing the wizard on each startup until the user chooses to not see it?
 
+### Beta.1
