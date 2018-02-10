@@ -1,5 +1,8 @@
 ### Alpha 4 - left to do
 
+
+***User feedback***
+
 ### Alpha 5 - left to do
 
 * Alpha 5: Decide on what text to show in the breathing notifications
