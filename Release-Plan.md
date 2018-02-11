@@ -9,8 +9,6 @@
   * Using the active breathing phrase (as now)
   * Using the first breathing phrase in the list (default is "breathing in i know i am breathing in")
   * Using a custom text like "smile!", "breathe", or similar
-* Alpha 5: Review and update the settings design
-
 
 Concrete:
 * [x] adding a display that shows the flow of the application reminders (breathing notification and dialog and perhaps the rest as well)
