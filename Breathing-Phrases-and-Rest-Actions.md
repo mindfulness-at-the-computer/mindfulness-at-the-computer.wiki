@@ -10,6 +10,7 @@ The default breathing phrases can be seen in the [`mc/model.py`](https://github.
 * Breathing with 5 skandhas and sending positive energy to self (in) and another person/persons (out)
   * example: Breathing in i care for my body, Breathing out i care for my dad's body
   * The 5 skandhas are: Body, Feelings, Perceptions, Mental Formations, Consciousness
+* Slowing down
 
 Types of breathing phrases:
 * Loving kindness for self
