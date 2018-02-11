@@ -1,5 +1,8 @@
+System information for different systems available to collaborators
 
-### SunyataZero (desktop computer)
+### SunyataZero
+
+#### Desktop computer
 
 ```
 INFO: System Localization: en_US
