@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* choosing a wait time using a drop down box
 * **conscious.observer suggests that we could have an option of having a breathing with a set number of seconds for the in and out breaths**
 * In the breathing notification popup: Showing a single-pixel-height "progress bar" with the amount of time left until the popup closes/disappears, to help the user focus
 * Ensuring that the application works on systems without a systray
