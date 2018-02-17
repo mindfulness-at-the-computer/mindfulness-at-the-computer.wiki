@@ -15,6 +15,10 @@ Anyone with a github login can edit and contribute to this wiki
 
 *TBD*
 
+***
+
+https://drive.google.com/drive/folders/1He5UbzEBSCdYoFe_gFPKYvdMxTqQGiJ2?usp=sharing
+
 ### Adding new pages
 
 Please contact SunyataZero before creating new pages
