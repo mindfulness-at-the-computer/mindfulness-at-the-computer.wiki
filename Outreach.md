@@ -1,17 +1,20 @@
 Below is a list of postings/pages that we have made on websites to (1) advertise for people joining the project or (2) spreading the applications and get more users or feedback
 
-* Breath Aware - TBD
-* [Pycoders weekly](http://pycoders.com/submissions/) - TBD
-* [WakeUp FB group](https://www.facebook.com/groups/31810994336/about/) - TBD
-* https://theartofmindfulprogramming.com/ - TBD
-* https://psychcentral.com/resources/ - TBD
-* https://www.openhub.net/ - TBD
-* [Listed on up-for-grabs](http://up-for-grabs.net)
-* [MatC project/ad #1: Python Programmer @ Code 4 Social Good](https://app.code4socialgood.org/project/view/932)
-* [MatC project/ad #2: Online Marketing @ Code 4 Social Good](https://app.code4socialgood.org/project/view/942)
-* [MatC ad @ OSMI forums](https://forums.osmihelp.org/t/mindfulness-at-the-computer/1634)
-* [MatC ad for devs @ sourceforge](https://sourceforge.net/p/forge/helpwanted/programmers/thread/790bd85b/)
-* [MatC ad for logo designers @ sourceforge](https://sourceforge.net/p/forge/helpwanted/artists/thread/38be3439/)
+Site/Org | Ads for appl. | Ads for help | Notes
+---|---|---|---
+Breath Aware | TBD | -
+[Pycoders weekly](http://pycoders.com/submissions/) | TBD
+[WakeUp FB group](https://www.facebook.com/groups/31810994336/about/) | TBD
+[Buddhist Software Engineers](https://www.facebook.com/BuddhistEngineer/)
+[Buddhist Game Developers]()
+[The Art of Mindful Programming](https://theartofmindfulprogramming.com/)
+[psychcentral](https://psychcentral.com/resources/) | TBD | N/A
+[OpenHub](https://www.openhub.net/) | N/A | TBD
+[up-for-grabs](http://up-for-grabs.net) | Listed! | N/A
+[Code4SocialGood]() | N/A | [Python Programmer](https://app.code4socialgood.org/project/view/932), [Online Marketing],(https://app.code4socialgood.org/project/view/942)
+[OSMI forums]() | N/A | [Alpha 3 and 4](https://forums.osmihelp.org/t/mindfulness-at-the-computer/1634)
+[Sourceforge]() | N/A | [Python programmers](https://sourceforge.net/p/forge/helpwanted/programmers/thread/790bd85b/), [Logo designers @ sourceforge](https://sourceforge.net/p/forge/helpwanted/artists/thread/38be3439/)
+
 * [MatC ad for design reviewer @ opensourcedesign](http://opensourcedesign.net/jobs/jobs/2018-01-14-design-review-for-mindfulness-application)
 * [MatC page @ OpenHub](https://www.openhub.net/p/mindfulness-at-the-computer)
 * [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha) [alpha 4](https://www.reddit.com/r/Buddhism/comments/7ypi1p/mindfulness_at_the_computer_alpha_4_release/?st=jdumz4dh&sh=05f775b9)
