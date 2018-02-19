@@ -12,6 +12,7 @@ Below is a list of postings/pages that we have made on websites to (1) advertise
 * [MatC ad @ OSMI forums](https://forums.osmihelp.org/t/mindfulness-at-the-computer/1634)
 * [MatC ad for devs @ sourceforge](https://sourceforge.net/p/forge/helpwanted/programmers/thread/790bd85b/)
 * [MatC ad for logo designers @ sourceforge](https://sourceforge.net/p/forge/helpwanted/artists/thread/38be3439/)
+* [MatC ad for design reviewer @ opensourcedesign](http://opensourcedesign.net/jobs/jobs/2018-01-14-design-review-for-mindfulness-application)
 * [MatC page @ OpenHub](https://www.openhub.net/p/mindfulness-at-the-computer)
 * [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha)
 * [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha)
