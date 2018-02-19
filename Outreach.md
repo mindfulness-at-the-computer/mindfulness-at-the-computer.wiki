@@ -8,16 +8,17 @@ Below is a list of postings/pages that we have made on websites to (1) advertise
 * https://www.openhub.net/ - TBD
 * [Listed on up-for-grabs](http://up-for-grabs.net)
 * [MatC project/ad #1: Python Programmer @ Code 4 Social Good](https://app.code4socialgood.org/project/view/932)
-* [MatC project/ad #2: Online Marketign @ Code 4 Social Good](https://app.code4socialgood.org/project/view/942)
+* [MatC project/ad #2: Online Marketing @ Code 4 Social Good](https://app.code4socialgood.org/project/view/942)
 * [MatC ad @ OSMI forums](https://forums.osmihelp.org/t/mindfulness-at-the-computer/1634)
 * [MatC ad for devs @ sourceforge](https://sourceforge.net/p/forge/helpwanted/programmers/thread/790bd85b/)
 * [MatC ad for logo designers @ sourceforge](https://sourceforge.net/p/forge/helpwanted/artists/thread/38be3439/)
 * [MatC ad for design reviewer @ opensourcedesign](http://opensourcedesign.net/jobs/jobs/2018-01-14-design-review-for-mindfulness-application)
 * [MatC page @ OpenHub](https://www.openhub.net/p/mindfulness-at-the-computer)
-* [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha)
-* [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha)
+* [MatC ad @ reddit/Buddhism](https://www.reddit.com/r/Buddhism/comments/72vtuj/software_mindfulness_at_the_computer_alpha) [alpha 4](https://www.reddit.com/r/Buddhism/comments/7ypi1p/mindfulness_at_the_computer_alpha_4_release/?st=jdumz4dh&sh=05f775b9)
+* [MatC ad @ reddit/Mindfulness](https://www.reddit.com/r/Mindfulness/comments/72wava/software_mindfulness_at_the_computer_alpha) [alpha 4](https://www.reddit.com/r/Mindfulness/comments/7ypjdz/mindfulness_at_the_computer_alpha_4_release/?st=jdun2exc&sh=cbc9ef76)
 * AlternativeTo - TDB
   * > Can I add not released apps / websites / software to the site? --- If the app is in closed beta or just announced we do not accept it. If the app is in open beta or "kind of easy" to get access to we will probably accept it.
+* [SuttaCentral - alpha 4](https://discourse.suttacentral.net/t/mindfulness-at-the-computer-alpha-4-release/8354)
 
 These are organizations that may be interested in the application and where we could spread the word:
 
@@ -26,7 +27,6 @@ These are organizations that may be interested in the application and where we c
 * http://bluehackers.org/
 * https://www.if-me.org/
 * https://wkup.org/contact/ - Email sent 2017-10-12
-* https://discourse.suttacentral.net/c/the-watercooler
 
 Websites listing free software:
 * https://directory.fsf.org/wiki/Main_Page - TBD
