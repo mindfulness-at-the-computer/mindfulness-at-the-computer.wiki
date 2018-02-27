@@ -1,5 +1,9 @@
 Please don't mention the name of the user unless she/he approves of this
 
+# Alpha 4
+
+## Feedback
+
 ### Torgny
 * this application can be useful for back-problems
   * posture
@@ -10,8 +14,11 @@ Please don't mention the name of the user unless she/he approves of this
 * the application is good overall and impressive
 * has had problems with multiple instances running
 * has had problems with finding the application in the system tray
+* rest actions are nice because they help the user to be kind to himself
 
 ### User 2
 * 
+
+## Possible Interview Questions
 
 
