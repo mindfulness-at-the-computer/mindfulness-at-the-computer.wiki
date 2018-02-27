@@ -21,4 +21,61 @@ Please don't mention the name of the user unless she/he approves of this
 
 ## Possible Interview Questions
 
+### Frequency of usage
 
+#### When did you start using the application?
+
+#### How many days have you been using the application?
+If not all days since install, why?
+
+#### Did you add the application to auto-start?
+
+### Ease of use
+
+#### Was it easy to understand how to use the application?
+
+#### Where did you gather information about how to use the application?
+* Tooltips
+* Intro wizard/guide
+* User guide on website
+* (future: videos)
+
+### Features
+
+#### How are you using the application?
+
+#### Are you using the breathing reminders?
+
+#### Are you using the breathing dialog?
+
+#### Have you added new breathing phrases?
+
+#### Are you using the rest reminder?
+
+#### Have you added new rest actions?
+
+### Impact
+
+#### Has the application changed how you feel in your body when using the computer?
+
+#### Do you take breaks more often than before?
+
+#### Are you more aware of your breathing when using the application?
+
+### Evaluation
+
+#### Are you frustrated by the notifications?
+* Breathing dialog
+* Breathing reminder
+* Rest reminder
+
+#### What do you find useful?
+
+#### What can be improved?
+
+#### If you were to design the application from scratch what would you do?
+(Framing it this way may help users to be more open with sharing things that they are afraid we will be offended by)
+
+### Other questions
+
+#### Are you willing to answer similar questions in the future?
