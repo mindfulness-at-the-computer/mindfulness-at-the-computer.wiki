@@ -82,12 +82,12 @@ Remaining issues:
 
 # Similar Applications
 
-* https://www.breatheaware.com/
-* Stillness Buddy - [videos](https://www.youtube.com/channel/UCgw-OdeyaRgwKJMX3pXQBUw)
-* https://twitter.com/tinycarebot
-* https://addons.mozilla.org/en-US/firefox/addon/BellOfMindfulness/
-* RSI break: https://github.com/KDE/rsibreak
-  * https://alternativeto.net/software/rsibreak/
+* [BreathAware](https://www.breatheaware.com/) - A sports application that offers short video lessons on dealing with stress, developing healthy habits in regard to food, and how you work in your workplace
+* [Stillness Buddy](https://www.indiegogo.com/projects/stillness-buddy#/)- Application focused on helping people to alleviate stress and be more in the present moment.
+* [Tiny Care Bot](https://twitter.com/tinycarebot)- A twitter bot that offers hourly advice relating to mindfulness, from reminding you to take a stretch, to playing soothing music.
+* [Bell of Mindfulness](https://chrome.google.com/webstore/detail/bell-of-mindfulness/lggmmceliiaoddfnbaccgpfnpoifilic?hl=en) - Web plugin that plays a sound to remind you to take a break.
+* [RSIBreak](https://github.com/KDE/rsibreak) - Application to help prevent repetitive strain injury by taking breaks
+  * [Various RSI alternatives](https://alternativeto.net/software/rsibreak/) - Several apps that remind users to take breaks , similar to RSIBreak
 
 
 Lists of applications:
