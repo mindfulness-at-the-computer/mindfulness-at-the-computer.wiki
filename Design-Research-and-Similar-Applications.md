@@ -86,6 +86,7 @@ Remaining issues:
 * [Stillness Buddy](https://www.indiegogo.com/projects/stillness-buddy#/)- Application focused on helping people to alleviate stress and be more in the present moment.
 * [Tiny Care Bot](https://twitter.com/tinycarebot)- A twitter bot that offers hourly advice relating to mindfulness, from reminding you to take a stretch, to playing soothing music.
 * [Bell of Mindfulness](https://chrome.google.com/webstore/detail/bell-of-mindfulness/lggmmceliiaoddfnbaccgpfnpoifilic?hl=en) - Web plugin that plays a sound to remind you to take a break.
+* [EyeLeo](http://eyeleo.com/) - Application that helps people take breaks from the computer to rest their eyes, offers eye exercises also
 * [RSIBreak](https://github.com/KDE/rsibreak) - Application to help prevent repetitive strain injury by taking breaks
   * [Various RSI alternatives](https://alternativeto.net/software/rsibreak/) - Several apps that remind users to take breaks , similar to RSIBreak
 
