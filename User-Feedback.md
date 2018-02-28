@@ -17,7 +17,9 @@ Please don't mention the name of the user unless she/he approves of this
 * rest actions are nice because they help the user to be kind to himself
 
 ### User 2
-* 
+* on Windows 10 the font of the headers is huge
+* nice that you can customize everything
+* would be nice to be able to mute the application for a certain period after which it will behave normally (for watching films)
 
 ## Possible Interview Questions
 
