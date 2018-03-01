@@ -55,29 +55,27 @@ Brain storming, new features, etc. Please add the latest to the top of the list
 * Storing alternate breathing timings for easy switching
 * Add inline help text for new users
 * Put rest reminder progress bar in the status bar
-* Insights into what is important with using the computer:
-  * contributing
-  * happy sitting here
-* Helpful messages in the status bar. For example:
-  * ex: "for best effect, please use a square (1x1) image"
+* Adding a status bar and using this for helpful messages in. For example:
   * ex: "changes are automatically saved"
 * Ending the day with deep relaxation
+  * This could be connected to an audio track
 * Automating when certain phrases are activated
   * Time of day
   * Day of week
 * List of "Bells of mindfulness" - things that can be used for us to remember to come back to ourselves - either as wisdom or in it's own area. These can be things that would normally stress a person
 * Clicking on the notification to continue with the next phrase, or to randomize
-* For x11: add hover functionality for the systray. https://stackoverflow.com/questions/21795919/how-to-catch-the-mousehover-event-for-qsystemtrayicon
 * Fullscreen of breathing area when breathing
 
 
 ### Removed
 * Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
   * Presets could be for all the settings, so everything is switched at the same time
+* Insights into what is important with using the computer:
+  * contributing
+  * happy sitting here
 
 
 ### Application problems
 
 * One problem is that the user may not wait until her next natural in breath when seeing the breathing "popup" dialog
-* Maybe too much focus on the length of the in- and out-breath
-* 
+
