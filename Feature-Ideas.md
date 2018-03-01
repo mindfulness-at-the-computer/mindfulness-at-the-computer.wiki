@@ -1,36 +1,20 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
-* **Wisdom notes** (cmp with Stillness Buddy)
 * Inspiring quotes etc together with the rest reminders
   * Allow images instead of quotes, or create a third tab for just images?
   * Add a nice and simple gradient background for the quotes?
+  * **Wisdom notes** (cmp with Stillness Buddy)
 * ideas from [stillness buddy](https://www.youtube.com/watch?v=eXDN1VMH24Q)
-* choosing a wait time using a drop down box
+* ideas from workrave
+* choosing a wait time - for the rest reminder - using a drop down box
 * **conscious.observer suggests that we could have an option of having a breathing with a set number of seconds for the in and out breaths**
-* In the breathing notification popup: Showing a single-pixel-height "progress bar" with the amount of time left until the popup closes/disappears, to help the user focus
-* Ensuring that the application works on systems without a systray
-* **Allowing the user to select a different directory where files are saved**
 * **Different phrases for the breathing notification and for the dialog**
-* Showing the number of minutes since the last break
 * Show length of breaks together with the breathing history
-* Showing a small progress bar for resting in the systray icon
-* Breathing notification setting to be in sync (or just before) rest reminders
-* In the rest reminders: "I have just taken a break"
 * Dark Theme
-* Waiting for a time period specified in the rest notification window
-* **Walking meditation phrases for the rest**
-* Pausing breathing and rest notifications for a specified amount of time
-* **In the new breathing interface:** Setting an intention (single phrase) that the user can breathe with. Two alternative implementations:
-  * Letting the phrase be static and the box/ellipse change size
-  * Letting the phrase change size and letting the box/ellipse have the same size
 * **given the following scenario: the user takes a break. When the user wants to return to work, he/she could (optionally) type in an intention to continue**
-* Systray: Open breathing dialog on left click (rather than the main window) 
 * Collection of phrases (that can for example be randomized)
   * Optionally: Sequential phrases
 * Darken the background when starting breathing (pressing "in") until closing the dialog
-* Darken the background when taking a break
-* Shortened breathing phrases (ex: in, out)
-* Sequences of breathing phrases as an alternative rest action or guided meditation
 * Empathy with user before breathing
 * Gatha for rest activity (ex making tea gatha)
   * **This could be shown when the user hovers over the rest action**
@@ -64,7 +48,11 @@ Brain storming, new features, etc. Please add the latest to the top of the list
 * Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
 * Choosing a different directory for user files (to make it easier to backup)
 * Bold for important actions (ex: take break now, close and reset timer)
-
+* Sequences of breathing phrases as an alternative rest action or guided meditation
+* In the breathing notification popup: Showing a single-pixel-height "progress bar" with the amount of time left until the popup closes/disappears, to help the user focus
+* Breathing notification setting to be in sync (or just before) rest reminders
+* Showing the number of minutes since the last break
+* Ensuring that the application works on systems without a systray - removed because this is a very low prio now. Maybe if a user asks for this we can add it
 
 ### Application problems
 
