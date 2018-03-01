@@ -11,6 +11,6 @@ It's all too easy to lose ourselves, to become preoccupied with work and not be 
 
 ### How is mindfulness at the computer different?
 
-MATC is different in that we give you rest reminders with suggestions on what you can do in that break time. Not only that, but our interface allows for a level of customizing to make the experience perfect for you! Being mindful of your breathing is a core component, and with our interactive and intuitive design, it will help you to focus on inhalation and exhalation, helping you to become mindful.
+MATC is different in that it will help you to really focus on your breathing, which is a core component of being mindful. With our interactive and intuitive design, it will help you to focus on inhalation and exhalation, helping you to become mindful. We also give you rest reminders with suggestions on what you can do in that break time. Not only that, but our interface allows for a level of customizing to make the experience perfect for you! 
 
 
