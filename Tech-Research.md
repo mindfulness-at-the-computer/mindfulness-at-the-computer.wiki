@@ -117,6 +117,8 @@ https://stackoverflow.com/questions/1616228/pyqt-gui-testing
 
 Testing debian packages built with Travis: http://travis.debian.net/
 
+http://luisquintanilla.me/2018/02/18/testing-deploying-python-projects-travisci/
+
 ### unittest
 
 At the time of writing we are using unittest rather than pytest. The reasons for this choice:
