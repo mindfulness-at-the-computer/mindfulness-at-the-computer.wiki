@@ -35,3 +35,7 @@
 
 "choosing a wait time - for the rest reminder - using a drop down box" - right now wait time is 2 minutes, which makes it possible to see the "prepare yourself for rest" popup (which is shown one minute before the rest reminder)
 "Inspiring quotes etc together with the rest reminders - quotes or images" - @mbed67 and all: This is a big one, do we want to do this? It's inspired by StillnessBuddy, but the user would have to type in the quotes by herself for copyright reasons
+
+***
+
+Also here are all issues tagged with "question" and "design": https://github.com/mindfulness-at-the-computer/mindfulness-at-the-computer/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Aquestion+label%3Adesign
