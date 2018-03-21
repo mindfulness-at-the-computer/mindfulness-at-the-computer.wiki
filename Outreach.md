@@ -41,6 +41,12 @@ Websites listing free software:
 
 > This application may help you remain mindful of your breathing if you spend a lot of time in front of the computer: https://sunyatazero.github.io/mindfulness-at-the-computer/
 
+> Hi! My name is ___, and i'm a software developer working with free open source software. I and a group of people have been working on a mindfulness application that we call "Mindfulness at the Computer" and we would like to spread the word to people in the mindfulness community. ___
+
+> I've been working on a mindfulness application for the computer and wanted to ask if you'd be interested in trying it out? You can download it here: https://mindfulness-at-the-computer.github.io/downloads/
+
+> I've been working on an application which can help users relax and take breaks when working at the computer for a long time, we call it "Mindfulness at the Computer". If you like you can try it out by downloading it from here: https://mindfulness-at-the-computer.github.io/downloads/
+
 > 
 
 
