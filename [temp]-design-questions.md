@@ -2,6 +2,8 @@
 
 @mbed67 I'm thinking of adding another breathing phrase "happy just being" or "happy just sitting" or something like this. Often we are in a "doing mode" when at the computer so this may be useful, what do you think?
 
+(Edit: Also do we want to add a phrase about slowing down?)
+
 @mbed67 @yigitsever "Add inline help text for new users" - do we need this now that we have the intro dialog and the tooltips for the buttons?
 
 @mbed67 and all: "Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)" - I'm considering removing this, it's important to at least stand up every 30 minutes or so, so therefore i don't know if this is a good idea. Also the user can use the interface as it is designed now in this way, by just clicking on "close and breathe" straight away
