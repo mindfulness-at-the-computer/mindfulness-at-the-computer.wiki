@@ -23,6 +23,12 @@ Breath Aware | TBD | -
   * > Can I add not released apps / websites / software to the site? --- If the app is in closed beta or just announced we do not accept it. If the app is in open beta or "kind of easy" to get access to we will probably accept it.
 * [SuttaCentral - alpha 4](https://discourse.suttacentral.net/t/mindfulness-at-the-computer-alpha-4-release/8354)
 
+Social media (with tags for FOSS and self-care):
+* twitter
+* diaspora
+* mastodon
+* fb
+
 These are organizations that may be interested in the application and where we could spread the word:
 
 * https://centerformsc.org/
