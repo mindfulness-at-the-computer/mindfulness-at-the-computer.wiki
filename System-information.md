@@ -36,27 +36,25 @@ Desktop: LXDE
 ### mbed67
 
 ```
-INFO: ##### System Information #####
-INFO: Application name: 1.0.0-alpha.4
-INFO: Application version: 1.0.0-alpha.4
-INFO: Application database schema version: 13
-INFO: Python version: 3.6.3 (v3.6.3:2c5fed86e0, Oct  3 2017, 00:32:08)
+Application name: 1.0.0-alpha.4
+Application version: 1.0.0-alpha.4
+Application database schema version: 15
+Python version: 3.6.3 (v3.6.3:2c5fed86e0, Oct  3 2017, 00:32:08) 
 [GCC 4.2.1 (Apple Inc. build 5666) (dot 3)]
-INFO: SQLite version: 3.14.2
-INFO: PySQLite (Python module) version: 2.6.0
-INFO: Qt version: 5.9.1
-INFO: PyQt (Python module) version: 5.9
-INFO: Virtual desktop: False
-INFO: Screen count: 1
-INFO: Primary screen: 0
-INFO: System tray available: Yes
-INFO: System tray notifications supported: Yes
-INFO: buildCpuArchitecture: x86_64
-INFO: currentCpuArchitecture: x86_64
-INFO: kernel type: darwin
-INFO: kernel version: 16.7.0
-INFO: product name and version: macOS Sierra (10.12)
-INFO: #####
+SQLite version: 3.14.2
+PySQLite (Python module) version: 2.6.0
+Qt version: 5.9.1
+PyQt (Python module) version: 5.9
+Virtual desktop: False
+Screen count: 1
+Primary screen: 0
+System tray available: Yes
+System tray notifications supported: Yes
+buildCpuArchitecture: x86_64
+currentCpuArchitecture: x86_64
+kernel type: darwin
+kernel version: 17.4.0
+product name and version: macOS High Sierra (10.13)
 ```
 
 ### @deepthinidwannaya
