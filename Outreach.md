@@ -42,9 +42,9 @@ Websites listing free software:
 
 ### Examples of what you can write
 
-> Mindfulness at the Computer is a free software application for people spending many hours in front of the computer https://sunyatazero.github.io/mindfulness-at-the-computer/
+> Mindfulness at the Computer is a free software application for people spending many hours in front of the computer https://mindfulness-at-the-computer.github.io/
 
-> This application may help you remain mindful of your breathing if you spend a lot of time in front of the computer: https://sunyatazero.github.io/mindfulness-at-the-computer/
+> This application may help you remain mindful of your breathing if you spend a lot of time in front of the computer: https://mindfulness-at-the-computer.github.io/
 
 > Hi! My name is ___, and i'm a software developer working with free open source software. I and a group of people have been working on a mindfulness application that we call "Mindfulness at the Computer" and we would like to spread the word to people in the mindfulness community. ___
 
