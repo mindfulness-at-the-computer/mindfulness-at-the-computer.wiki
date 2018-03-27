@@ -35,7 +35,7 @@ Brain storming, new features, etc. Please add the latest to the top of the list
 ### Removed
 * Add inline help text for new users
 * Fullscreen
-* Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
+* Presets for easy switching between time intervals --- [old issue](https://github.com/mindfulness-at-the-computer/mindfulness-at-the-computer/issues/56) - Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
   * Presets could be for all the settings, so everything is switched at the same time
 * Insights into what is important with using the computer:
   * contributing
