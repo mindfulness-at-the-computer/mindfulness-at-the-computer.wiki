@@ -1,18 +1,3 @@
-@mbed67 I'm thinking of adding another breathing phrase "happy just being" or "happy just sitting" or something like this. Often we are in a "doing mode" when at the computer so this may be useful, what do you think?
-
-(Edit: Also do we want to add a phrase about slowing down?)
-
-@mbed67 @yigitsever "Add inline help text for new users" - do we need this now that we have the intro dialog and the tooltips for the buttons?
-
-@mbed67 and all: "Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)" - I'm considering removing this, it's important to at least stand up every 30 minutes or so, so therefore i don't know if this is a good idea. Also the user can use the interface as it is designed now in this way, by just clicking on "close and breathe" straight away
-
-"Choosing a different directory for user files (to make it easier to backup)" - i've removed this, i think it's not too important with backup since any customization the user does can relatively easily be remembered and restored manually
-"Bold for important actions" - i've removed this as the important things will happen when a timer is fired
-
-"Mindfulness of body, feelings, mental formations, consciousness" - this was more of a note i added, so i have removed this now. Awareness of breathing and body is probably most important when sitting at the computer, but we have added some breathing phrases related to the other things as well
-
-"Empathy with user before breathing" - @mbed67 i remember you saying something about wanting to connect with the feelings of the user? Any thouhgts on this?
-
 "Gatha for rest activity (ex making tea gatha) - This could be shown when the user hovers over the rest action (in the rest dialog)" - @mbed67 and all: Do you like this idea?
 
 "Sequences of breathing phrases as an alternative rest action or guided meditation" - i will remove this since we are more dealing with mindfulness than with concentration
