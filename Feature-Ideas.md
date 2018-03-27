@@ -27,7 +27,6 @@ Brain storming, new features, etc. Please add the latest to the top of the list
 * GUI: Breathing in and out text in between the in and out breathing columns (creating some vertical distance between the columns)
 * GUI: **Alternative breathing visualizations**
   * Inspiration: https://itunes.apple.com/us/app/breathe-relaxation-and-breath-training/id1106998959?mt=8
-* Add inline help text for new users
 * Adding a status bar and using this for helpful messages in. For example:
   * ex: "changes are automatically saved"
 * Ending the day with deep relaxation
@@ -37,16 +36,16 @@ Brain storming, new features, etc. Please add the latest to the top of the list
   * Day of week
 * List of "Bells of mindfulness" - things that can be used for us to remember to come back to ourselves - either as wisdom or in it's own area. These can be things that would normally stress a person
 * Clicking on the notification to continue with the next phrase, or to randomize
-* Fullscreen of breathing area when breathing
-
 
 ### Removed
+* Add inline help text for new users
+* Fullscreen
 * Presets for easy switching between time intervals --- Removed to minimize distinction between work and "play". This also makes sense because the work computer is probably different from the "play" computer
   * Presets could be for all the settings, so everything is switched at the same time
 * Insights into what is important with using the computer:
   * contributing
   * happy sitting here
-* Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself)
+* Taking a breathing break as an alternative to going away from the computer (this may be a change in the documentation and presentation rather than in the application itself) --- Removed because the application already supports this
 * Choosing a different directory for user files (to make it easier to backup)
 * Bold for important actions (ex: take break now, close and reset timer)
 * Sequences of breathing phrases as an alternative rest action or guided meditation
