@@ -1,5 +1,3 @@
-@mbed67 "Fullscreen of breathing area when breathing" - is this something we want? As an option? Default? Please have your own opinions but my thinking is that we want the user to have a connection to the work she is doing so that mindfulness can more easily be maintained when exiting the breathing dialog. We can compare this to meditating with half-open eyes, it's a bit more difficult to do but it will make it easier to maintain mindfulness after we get off the cushion
-
 @mbed67 I'm thinking of adding another breathing phrase "happy just being" or "happy just sitting" or something like this. Often we are in a "doing mode" when at the computer so this may be useful, what do you think?
 
 (Edit: Also do we want to add a phrase about slowing down?)
