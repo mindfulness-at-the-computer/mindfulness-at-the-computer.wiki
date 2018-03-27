@@ -4,6 +4,7 @@
 The default breathing phrases can be seen in the [`mc/model.py`](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py) file in the `populate_db_with_setup_data` function, (currently located [on this line](https://github.com/SunyataZero/mindfulness-at-the-computer/blob/master/mc/model.py#L562))
 
 ## Suggestions for new phrases to add
+* **breathing in I am aware of how I feel, breathing out I smile to my feelings**
 * Breathing for myself, breathing for others
 * Resting in self-compassion
 * May I be well in body and mind
