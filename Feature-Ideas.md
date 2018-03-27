@@ -1,5 +1,8 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Walking meditation integrated
+  * counting the steps
+  * walking gatha
 * slow / lazy mode - can help the user get used to doing things more slowly
 * Inspiring quotes etc together with the rest reminders
   * Allow images instead of quotes, or create a third tab for just images?
