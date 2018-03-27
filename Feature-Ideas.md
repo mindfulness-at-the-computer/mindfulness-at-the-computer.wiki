@@ -5,18 +5,11 @@ Brain storming, new features, etc. Please add the latest to the top of the list
   * Allow images instead of quotes, or create a third tab for just images?
   * Add a nice and simple gradient background for the quotes?
   * **Wisdom notes** (cmp with Stillness Buddy)
-* ideas from [stillness buddy](https://www.youtube.com/watch?v=eXDN1VMH24Q)
-* ideas from workrave
 * choosing a wait time - for the rest reminder - using a drop down box
-* **conscious.observer suggests that we could have an option of having a breathing with a set number of seconds for the in and out breaths**
 * **Different phrases for the breathing notification and for the dialog**
-* Show length of breaks together with the breathing history
 * Dark Theme
 * **given the following scenario: the user takes a break. When the user wants to return to work, he/she could (optionally) type in an intention to continue**
-* Collection of phrases (that can for example be randomized)
-  * Optionally: Sequential phrases
 * Darken the background when starting breathing (pressing "in") until closing the dialog
-* Empathy with user before breathing
 * Gatha for rest activity (ex making tea gatha)
   * **This could be shown when the user hovers over the rest action**
 * Setting a minimum time for a break (starts to count from the time that the user presses the first button)
@@ -24,7 +17,6 @@ Brain storming, new features, etc. Please add the latest to the top of the list
 * After coming back from a break: User can select a new breathing phrase from a combobox (or other widget)
 * GUI: Show date and/or time in the breathing graphics view?
   * maybe hour
-* GUI: Breathing in and out text in between the in and out breathing columns (creating some vertical distance between the columns)
 * GUI: **Alternative breathing visualizations**
   * Inspiration: https://itunes.apple.com/us/app/breathe-relaxation-and-breath-training/id1106998959?mt=8
 * Adding a status bar and using this for helpful messages in. For example:
