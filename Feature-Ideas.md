@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Allowing the user to customize the help text for the breathing dialog
 * Walking meditation integrated
   * counting the steps
   * walking gatha
