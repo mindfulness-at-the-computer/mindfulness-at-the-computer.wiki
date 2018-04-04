@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* themes for the seasons. Have more brown and orange in the autumn, more yellow in the summer etc
 * Allowing the user to customize the help text for the breathing dialog
 * Walking meditation integrated
   * counting the steps
