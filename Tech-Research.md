@@ -69,6 +69,14 @@ QSound:
 
 * Signals: http://pyqt.sourceforge.net/Docs/PyQt5/signals_slots.html#PyQt5.QtCore.pyqtSignal
 
+### Using Python's SQLite module or using Qt's SQLite ORM
+
+We have decided to use Python's SQLite module rather than Qt's system for a couple of reasons:
+* Python's SQLite module was recommended by people in the pyqt@freenode IRC chat room (in most cases, unless dealing with longer lists)
+* Python's SQLite module has better documentation, Qt's SQLite documentation lacks examples
+* Qt's SQLite is a bit difficult to understand
+* Python is often the reason that people are interested in our project and people are more likely to be interested in working with code that is closer to Python than to Qt
+
 ### Example PyQt projects
 
 * **https://github.com/altendky/graham**
