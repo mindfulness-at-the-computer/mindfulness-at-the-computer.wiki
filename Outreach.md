@@ -65,3 +65,7 @@ Websites listing free software:
 > The project really stands out on first-contributions type of lists because of its overwhelming friendliness
 
 -Yigit
+
+> There are many brilliant aspects to the app, but one of my favourite is how unintrusive it is - this is a particularly impressive feat for an app whose specific purpose is to intrude (or supportively interrupt, to put it a bit better). I find you’ve achieved an excellent balance between calling attention and being discrete.
+
+-Aminah
