@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* presenting the benefits of mindfulness inside the application - maybe at startup?
 * Adding the option of disabling the breathing dialog - without turning off the breathing notifications --- I worry about giving this as an easy option to set as this is the most important and central part of the application. However it is possible to reach the breathing dialog in other ways than through the timer
 * collections/groups of rest actions: for when the user is engaged in some side project for example
 * themes for the seasons. Have more brown and orange in the autumn, more yellow in the summer etc
