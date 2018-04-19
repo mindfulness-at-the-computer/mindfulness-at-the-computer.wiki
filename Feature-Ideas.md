@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Always start with breathing in, out
 * **simply counting the number of breaths and the number of breaks**
 * saving the active phrase
 * presenting the benefits of mindfulness inside the application - maybe at startup?
