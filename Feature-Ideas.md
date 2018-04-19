@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* **simply counting the number of breaths and the number of breaks**
 * saving the active phrase
 * presenting the benefits of mindfulness inside the application - maybe at startup?
 * Adding the option of disabling the breathing dialog - without turning off the breathing notifications --- I worry about giving this as an easy option to set as this is the most important and central part of the application. However it is possible to reach the breathing dialog in other ways than through the timer
