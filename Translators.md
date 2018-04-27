@@ -5,7 +5,7 @@ We'd like to have at least two translators for each language (for reviews and re
 Language | Translator | Translator | Translator 
 ---|---|---|---
 Turkish | yigitsever
-Spanish |
+Spanish | GonzaloUlla
 French |
 German |
 Dutch | mbed67
