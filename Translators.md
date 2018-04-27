@@ -14,8 +14,6 @@ Dutch | mbed67
 Chinese Traditional | sinocelt | hoveronica
 Chinese Simplified | sinocelt
 Vietnamese |
-Swedish | SunyataZero
 Arabic |
-Chinese Traditional |
-Chinese Simplified |
+Swedish | SunyataZero
 
