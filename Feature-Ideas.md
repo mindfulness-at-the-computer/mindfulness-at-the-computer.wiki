@@ -1,5 +1,6 @@
 Brain storming, new features, etc. Please add the latest to the top of the list
 
+* Dynamic break intervals - https://itunes.apple.com/us/app/time-out-break-reminders/id402592703?mt=12
 * Rest dialog closes when detecting mouse input after one minute has passed from the start of the rest, and shows the breathing dialog straight away
 * Always start with breathing in, out
 * **simply counting the number of breaths and the number of breaks**
